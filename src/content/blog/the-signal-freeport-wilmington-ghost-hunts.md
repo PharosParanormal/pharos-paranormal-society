@@ -2,6 +2,7 @@
 title: "The Signal: A Maine Candy Shop Gets 'Certified' Haunted, and Wilmington Opens Its Landmarks to Overnight Ghost Hunters"
 date: 2026-12-01
 author: Pharos Paranormal Society
+coverImage: /images/blog-covers/Paranormal_News_This_Week_Freeport_Wilmington.webp
 excerpt: "A Maine paranormal team spends a night in a 19th-century Freeport building and comes away calling it haunted, a North Carolina company runs public overnight investigations inside a WWII battleship and two historic homes, and an honest look at why this week's gear search came up empty."
 tags:
   - the-signal
