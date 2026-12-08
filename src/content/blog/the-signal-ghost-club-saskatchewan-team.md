@@ -2,6 +2,7 @@
 title: "The Signal: The Ghost Club Earns a Guinness World Record, and a Saskatchewan Team Opens Its Case Files"
 date: 2026-12-08
 author: Pharos Paranormal Society
+coverImage: /images/blog-covers/Paranormal_News_This_Week_Ghost_Club_Saskatchewan.webp
 excerpt: "Britain's Ghost Club — traced back to 1855 and revived in 1882 — gets a rare feature as Guinness World Records' certified oldest paranormal investigation group, and a Saskatchewan team recounts sixteen years of basements, pianos, and one very specific question caught on tape."
 tags:
   - the-signal
