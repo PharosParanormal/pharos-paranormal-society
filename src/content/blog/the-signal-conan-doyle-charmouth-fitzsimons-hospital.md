@@ -2,6 +2,7 @@
 title: "The Signal: Conan Doyle's First Ghost Hunt Gets a Second Look, and a Colorado Army Hospital's Night Shift Catches Something on Tape"
 date: 2026-12-15
 author: Pharos Paranormal Society
+coverImage: /images/blog-covers/Paranormal_News_This_Week_Conan_Doyle_Fitzsimons.webp
 excerpt: "A Dorset historian revisits the ghost hunt that launched Arthur Conan Doyle's decades of psychical research and finds his own retelling doesn't match the Society for Psychical Research's contemporary file, while a Colorado team spends twelve hours wired into a former Army hospital and comes away with one unexplained voice."
 tags:
   - the-signal
