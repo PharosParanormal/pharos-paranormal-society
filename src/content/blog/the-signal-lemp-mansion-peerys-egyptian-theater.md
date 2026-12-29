@@ -2,6 +2,7 @@
 title: "The Signal: St. Louis's Infamous Lemp Mansion Goes Up for Sale, and a Utah Theater's 'Unseen Cast of Characters' Gets Investigated"
 date: 2026-12-29
 author: Pharos Paranormal Society
+coverImage: /images/blog-covers/Paranormal_News_This_Week_Lemp_Mansion_Egyptian.webp
 excerpt: "Nearly fifty years in one family's hands, the haunted Lemp Mansion hits the market in St. Louis, and a Utah investigation team spends a night chasing the spirit staff say still runs Ogden's historic Egyptian Theater."
 tags:
   - the-signal
